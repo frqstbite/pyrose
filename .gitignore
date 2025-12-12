@@ -1,0 +1,12 @@
+# Roblox Studio lock files
+*.rbxlx.lock
+*.rbxl.lock
+
+# Project artifacts
+Packages
+build/**
+sourcemap.json
+*.sourcemap.json
+*.rbxm
+*.rbxl
+*.rbxlx

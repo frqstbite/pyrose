@@ -1,0 +1,10 @@
+{
+  "name": "Pyrose",
+  "tree": {
+    "$path": "build",
+
+    "Packages": {
+      "$path": "Packages"
+    }
+  }
+}
